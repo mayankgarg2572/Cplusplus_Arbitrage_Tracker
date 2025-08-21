@@ -70,8 +70,8 @@ pacman -S --needed \
 ### Build & Install
 #### 1 · Release build
 ```bash
-git clone https://github.com/<your-fork>/
-cd 
+git clone https://github.com/<your-fork>
+cd Cplusplus_Arbitrage_Tracker
 mkdir -p build && cd build
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Release ..
 cmake --build . -j          # produces ./arb_live
